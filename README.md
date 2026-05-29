@@ -44,6 +44,7 @@ Finviz News Scraper → VADER Sentiment → yfinance Price Data
 ```
 stock-sentiment-predictor/
 ├── stock_sentiment_predictor.ipynb   # full pipeline + visualizations
+├── stock_sentiment_predictor.py # full pipeline + visualizations
 ├── requirements.txt
 └── README.md
 ```
